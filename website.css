@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+background-image: url(pexels-moose-photos-170195-1037995.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+
+
+}
+.full{
+       margin-top: 150px;
+       margin-left: 70px;
+
+}
+.container p{
+ font-family: cursive;
+margin-bottom: 20px;
+font-size: 30px;
+/* color: #E59292; */
+}
+.container h1{
+    font-size: 50px;
+    word-spacing: 10px;
+    margin-bottom: 50px;
+    font-weight: 800;
+}
+.container h1 span{
+ font-weight: 70;
+ color: #E59292;
+font-family: cursive;
+}
+
+.launch-time{
+    display: flex; 
+    /* margin-bottom: 30px; */
+}
+.launch-time div{
+    flex-basis: 100px;
+    margin-top: -10px;
+    font-size: 20px;
+}
+.launch-time div p{
+    font-size: 50px;
+}
+.launch-time div span{
+    font-size: 15px;
+}
+.full button{
+   display: flex;
+   justify-content: center;
+   justify-items: center;
+    background: transparent;
+    margin-top: 30px;
+    /* padding: 13px; */
+    /* width: 40px; */
+    width: 14%;
+    font-size: 18px;
+    padding: 7px;
+    cursor: pointer;
+    
+}
+.full button img{
+    width: 25px;
+    margin-left: 12px;
+}
